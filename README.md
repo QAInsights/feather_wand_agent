@@ -1,5 +1,8 @@
 # 🚀 Feather Wand Agent
 
+> [!IMPORTANT]
+> **Looking for AI inside the JMeter GUI?** Use the [Feather Wand JMeter plugin](https://github.com/QAInsights/jmeter-ai) and follow the [installation quickstart](https://jmeter.ai/quickstart/). Feather Wand Free needs no API key to start.
+
 ## 📝 Description
 Feather Wand Agent is a comprehensive AI-powered toolkit for performance testing and monitoring. It integrates multiple industry-standard performance testing tools (JMeter, k6, Gatling, and Locust) into a single, unified interface, allowing users to execute and analyze performance tests through natural language interactions.
 
